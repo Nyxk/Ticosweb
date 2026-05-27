@@ -1,0 +1,18 @@
+{
+    "A": {
+        "title": "Tu as répondu majoritairement A :",
+        "description": "La voie professionnelle semble être la plus adaptée à ton profil. Des formations comme le CAP ou le Bac Pro dans des domaines tels que le commerce, l'hôtellerie, le bâtiment ou les services à la personne pourraient te convenir."
+    },
+    "B": {
+        "title": "Tu as répondu majoritairement B :",
+        "description": "La voie technologique correspond bien à ton profil. Le Bac Technologique (STI2D, STMG, ST2S, STL...) te permettrait de bénéficier d'un enseignement à la fois théorique et pratique, tout en préparant des études supérieures courtes ou longues."
+    },
+    "C": {
+        "title": "Tu as répondu majoritairement C :",
+        "description": "La voie générale est faite pour toi. Le Bac Général avec des spécialités comme les Mathématiques, la Physique-Chimie, les SVT, le Droit, l'Histoire-Géographie ou les Langues te permettrait de préparer des études longues et variées."
+    },
+    "D": {
+        "title": "Tu as répondu majoritairement D :",
+        "description": "Tu as un profil créatif et polyvalent. Des spécialités comme les Arts, le Numérique et Sciences Informatiques (NSI), ou l'LLCE en voie générale, ou encore le Bac Technologique STD2A (arts appliqués) pourraient parfaitement correspondre à tes envies."
+    }
+}

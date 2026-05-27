@@ -1,0 +1,169 @@
+[
+    {
+        "question": "Quelle est ta moyenne générale approximative au 2ème et 3ème trimestre ?",
+        "options" : [{"texte": "En dessous de 8/20", "type": "A"},
+                    {"texte": "Entre 8/20 et 11/20", "type": "B"},
+                    {"texte": "Entre 12/20 et 14/20", "type": "C"},
+                    {"texte": "15/20 et au-dessus", "type": "D"}]
+    },
+    {
+        "question": "Dans quelles matières obtiens-tu tes meilleures notes",
+        "options" : [{"texte": "Mathématiques et Sciences (Physique-Chimie, SVT)", "type": "A"},
+                    {"texte": "Lettres et Sciences Humaines (Français, Histoire-Géographie, Philosophie)", "type": "B"},
+                    {"texte": "Langues vivantes (Anglais, Espagnol, Allemand...)", "type": "C"},
+                    {"texte": "Matières artistiques ou technologiques (Arts plastiques, Technologie, EPS)", "type": "D"}]
+
+    },
+    {
+        "question": "Dans quelles matières rencontres-tu le plus de difficultés ?",
+        "options" : [{"texte": "Mathématiques et Sciences", "type": "A"},
+                    {"texte": "Français et matières littéraires", "type": "B"},
+                    {"texte": "Langues vivantes", "type": "C"},
+                    {"texte": "Je n'ai pas de difficultés particulières dans une matière", "type": "D"}]
+
+    },
+    {
+        "question": "Comment évolue ton niveau scolaire entre le 2ème et le 3ème trimestre ?",
+        "options" : [{"texte": "Mes résultats baissent", "type": "A"},
+                    {"texte": "Mes résultats sont stables", "type": "B"},
+                    {"texte": "Mes résultats s'améliorent légèrement", "type": "C"},
+                    {"texte": "Mes résultats s'améliorent significativement", "type": "D"}]
+
+    },
+    {
+        "question": "Quel est ton niveau en Mathématiques au 3ème trimestre ?",
+        "options" : [{"texte": "En dessous de 8/20", "type": "A"},
+                    {"texte": "Entre 8/20 et 11/20", "type": "B"},
+                    {"texte": "Entre 12/20 et 14/20", "type": "C"},
+                    {"texte": "15/20 et au-dessus", "type": "D"}]
+
+    },
+    {
+        "question": "Quel est ton niveau en Français au 3ème trimestre",
+        "options" : [{"texte": "En dessous de 8/20", "type": "A"},
+                    {"texte": "Entre 8/20 et 11/20", "type": "B"},
+                    {"texte": "Entre 12/20 et 14/20", "type": "C"},
+                    {"texte": "15/20 et au-dessus", "type": "D"}]
+
+    },
+        {
+        "question": "Comment te situes-tu par rapport au travail scolaire ?",
+        "options" : [{"texte": "J'ai du mal à me mettre au travail et je me sens souvent dépassé(e)", "type": "A"},
+                    {"texte": "Je travaille quand c'est nécessaire mais sans grande motivation", "type": "B"},
+                    {"texte": "Je travaille régulièrement et j'arrive à suivre correctement", "type": "C"},
+                    {"texte": "Je suis très investi(e) dans mon travail et j'aime apprendre", "type": "D"}]
+
+    },
+        {
+        "question": "Quel type d'apprentissage te convient le mieux ?",
+        "options" : [{"texte": "J'apprends mieux en pratiquant et en faisant des exercices concrets", "type": "A"},
+                    {"texte": "J'apprends mieux en lisant et en écrivant", "type": "B"},
+                    {"texte": "J'apprends mieux en écoutant et en participant à des discussions", "type": "C"},
+                    {"texte": "J'apprends mieux en réalisant des projets ou des expériences", "type": "D"}]
+
+    },
+        {
+        "question": "Comment te sens-tu face aux cours théoriques et abstraits ?",
+        "options" : [{"texte": "Je me sens souvent perdu(e) et j'ai du mal à comprendre", "type": "A"},
+                    {"texte": "Je comprends mais j'ai besoin de beaucoup d'efforts", "type": "B"},
+                    {"texte": "Je comprends correctement avec un peu de travail", "type": "C"},
+                    {"texte": "J'aime les cours théoriques et je les comprends facilement", "type": "D"}]
+
+    },
+        {
+        "question": "As-tu déjà effectué un stage ou une période d'observation en entreprise ?",
+        "options" : [{"texte": "Non, et cela ne m'intéresse pas particulièrement", "type": "A"},
+                    {"texte": "Non, mais j'aimerais en faire un", "type": "B"},
+                    {"texte": "Oui, et cela m'a aidé à mieux cerner mes envies professionnelles", "type": "C"},
+                    {"texte": "Oui, et cela a confirmé mon projet professionnel", "type": "D"}]
+
+    },
+        {
+        "question": "Parmi ces domaines, lequel t'attire le plus ?",
+        "options" : [{"texte": "Les sciences, la technologie et l'informatique", "type": "A"},
+                    {"texte": "Les arts, la culture et la communication", "type": "B"},
+                    {"texte": "Le social, l'humain et l'éducation", "type": "C"},
+                    {"texte": "Le commerce, l'économie et la gestion", "type": "D"}]
+
+    },
+        {
+        "question": "Parmi ces activités, laquelle préfères-tu ?",
+        "options" : [{"texte": "Résoudre des problèmes mathématiques ou scientifiques", "type": "A"},
+                    {"texte": "Écrire, lire ou débattre d'idées", "type": "B"},
+                    {"texte": "Aider les autres et travailler en équipe", "type": "C"},
+                    {"texte": "Créer, dessiner ou concevoir des projets", "type": "D"}]
+
+    },
+        {
+        "question": "Comment envisages-tu ton futur métier ?",
+        "options" : [{"texte": "Un métier manuel ou technique avec des réalisations concrètes", "type": "A"},
+                    {"texte": "Un métier intellectuel nécessitant de longues études", "type": "B"},
+                    {"texte": "Un métier en contact avec le public ou les personnes", "type": "C"},
+                    {"texte": "Un métier créatif ou artistique", "type": "D"}]
+
+    },
+        {
+        "question": "Quelle est ton ambition professionnelle à long terme ?",
+        "options" : [{"texte": "Trouver rapidement un emploi stable après une formation courte", "type": "A"},
+                    {"texte": "Faire des études longues pour accéder à un métier qualifié", "type": "B"},
+                    {"texte": "Créer ma propre entreprise ou travailler en indépendant", "type": "C"},
+                    {"texte": "Je n'ai pas encore d'idée précise de mon avenir professionnel", "type": "D"}]
+
+    },
+        {
+        "question": "Parmi ces secteurs professionnels, lequel t'attire le plus ?",
+        "options" : [{"texte": "Santé, social et éducation", "type": "A"},
+                    {"texte": "Ingénierie, informatique et sciences", "type": "B"},
+                    {"texte": "Commerce, marketing et communication", "type": "C"},
+                    {"texte": "Arts, design et culture", "type": "D"}]
+
+    },
+        {
+        "question": "As-tu déjà une idée du métier que tu souhaites exercer plus tard ?",
+        "options" : [{"texte": "Non, je n'ai aucune idée", "type": "A"},
+                    {"texte": "J'ai quelques pistes mais rien de précis", "type": "B"},
+                    {"texte": "Oui, j'ai une idée mais je ne sais pas comment y accéder", "type": "C"},
+                    {"texte": "Oui, j'ai un projet professionnel précis et défini", "type": "D"}]
+
+    },
+        {
+        "question": "Quelle filière t'attire le plus après la 3ème ?",
+        "options" : [{"texte": "La voie professionnelle (CAP ou Bac Pro)", "type": "A"},
+                    {"texte": "La voie technologique (Bac Technologique)", "type": "B"},
+                    {"texte": "La voie générale (Bac Général)", "type": "C"},
+                    {"texte": "Je ne sais pas encore", "type": "D"}]
+
+    },
+        {
+        "question": "Qu'est-ce qui est le plus important pour toi dans ton futur parcours scolaire ?",
+        "options" : [{"texte": "Avoir rapidement des cours pratiques et concrets", "type": "A"},
+                    {"texte": "Avoir un enseignement varié avec des matières générales et spécialisées", "type": "B"},
+                    {"texte": "Avoir un enseignement théorique approfondi pour préparer des études longues", "type": "C"},
+                    {"texte": "Alterner entre les cours et le monde professionnel via l'apprentissage", "type": "D"}]
+
+    },
+        {
+        "question": "Comment te projettes-tu dans tes études après le lycée ?",
+        "options" : [{"texte": "Je souhaite arrêter les études le plus tôt possible et entrer dans la vie active", "type": "A"},
+                    {"texte": "Je souhaite faire une formation courte de 2 à 3 ans après le bac (BTS, BUT...)", "type": "B"},
+                    {"texte": "Je souhaite faire des études de 3 à 5 ans (licence, master...)", "type": "C"},
+                    {"texte": "Je souhaite faire de très longues études (médecine, droit, grandes écoles...)", "type": "D"}]
+
+    },
+        {
+        "question": "Parmi ces valeurs, laquelle est la plus importante pour toi dans ton futur métier ?",
+        "options" : [{"texte": "La stabilité et la sécurité de l'emploi", "type": "A"},
+                    {"texte": "L'épanouissement personnel et la passion", "type": "B"},
+                    {"texte": "La rémunération et l'évolution de carrière", "type": "C"},
+                    {"texte": "L'utilité sociale et l'impact sur la société", "type": "D"}]
+
+
+    }
+
+
+
+
+
+
+
+]
